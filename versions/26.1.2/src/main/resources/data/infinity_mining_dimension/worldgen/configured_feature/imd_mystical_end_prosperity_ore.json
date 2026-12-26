@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagradditions"
+    }
+  ],
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 8,
+    "targets": [
+      {
+        "state": {
+          "Name": "mysticalagradditions:end_prosperity_ore"
+        },
+        "target": {
+          "predicate_type": "tag_match",
+          "tag": "infinity_mining_dimension:end_stone_replaceables"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mythicbotany"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_misc_dragonstone",
+    "infinity_mining_dimension:imd_misc_elementium"
+  ],
+  "step": "underground_ores"
+}

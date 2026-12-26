@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "the_vault"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_vaulthunters_alexandrite",
+    "infinity_mining_dimension:imd_vaulthunters_ashium",
+    "infinity_mining_dimension:imd_vaulthunters_benitoite",
+    "infinity_mining_dimension:imd_vaulthunters_black_opal",
+    "infinity_mining_dimension:imd_vaulthunters_bomignite",
+    "infinity_mining_dimension:imd_vaulthunters_chromatic_iron",
+    "infinity_mining_dimension:imd_vaulthunters_echo",
+    "infinity_mining_dimension:imd_vaulthunters_gorginite",
+    "infinity_mining_dimension:imd_vaulthunters_iskallium",
+    "infinity_mining_dimension:imd_vaulthunters_larimar",
+    "infinity_mining_dimension:imd_vaulthunters_painite",
+    "infinity_mining_dimension:imd_vaulthunters_petzanite",
+    "infinity_mining_dimension:imd_vaulthunters_sparkletine",
+    "infinity_mining_dimension:imd_vaulthunters_stone",
+    "infinity_mining_dimension:imd_vaulthunters_tubium",
+    "infinity_mining_dimension:imd_vaulthunters_upaline",
+    "infinity_mining_dimension:imd_vaulthunters_wutodie",
+    "infinity_mining_dimension:imd_vaulthunters_xenium"
+  ],
+  "step": "underground_ores"
+}

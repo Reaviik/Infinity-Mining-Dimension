@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0,
+  "size": 46,
+  "targets": [
+    {
+      "state": "minecraft:blackstone",
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "infinity_mining_dimension:end_stone_replaceables"
+      }
+    }
+  ]
+}

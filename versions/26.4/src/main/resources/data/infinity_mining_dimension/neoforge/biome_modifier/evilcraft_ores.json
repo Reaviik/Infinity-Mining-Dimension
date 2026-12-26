@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_misc_dark",
+    "infinity_mining_dimension:imd_misc_deepslate_dark"
+  ],
+  "step": "underground_ores"
+}

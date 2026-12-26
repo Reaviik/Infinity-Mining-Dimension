@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_gobber_deepslate_gobber",
+    "infinity_mining_dimension:imd_gobber_end_gobber",
+    "infinity_mining_dimension:imd_gobber_gobbee",
+    "infinity_mining_dimension:imd_gobber_netehr_gobber"
+  ],
+  "step": "underground_ores"
+}

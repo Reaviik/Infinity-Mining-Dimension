@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_misc_end_anglesite",
+    "infinity_mining_dimension:imd_misc_nether_benitoide",
+    "infinity_mining_dimension:imd_misc_yellorite"
+  ],
+  "step": "underground_ores"
+}

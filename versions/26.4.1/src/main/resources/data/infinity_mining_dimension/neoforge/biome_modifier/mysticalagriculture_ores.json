@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_mystical_deepslate_inferium",
+    "infinity_mining_dimension:imd_mystical_deepslate_prosperity",
+    "infinity_mining_dimension:imd_mystical_inferium",
+    "infinity_mining_dimension:imd_mystical_nether_soulium",
+    "infinity_mining_dimension:imd_mystical_prosperity"
+  ],
+  "step": "underground_ores"
+}

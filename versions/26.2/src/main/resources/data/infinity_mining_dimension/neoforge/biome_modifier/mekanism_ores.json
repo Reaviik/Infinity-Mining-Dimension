@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_mekanism_deepslate_fluorite",
+    "infinity_mining_dimension:imd_mekanism_deepslate_lead",
+    "infinity_mining_dimension:imd_mekanism_deepslate_osmium_ore",
+    "infinity_mining_dimension:imd_mekanism_deepslate_tin",
+    "infinity_mining_dimension:imd_mekanism_deepslate_uranium",
+    "infinity_mining_dimension:imd_mekanism_fluorite",
+    "infinity_mining_dimension:imd_mekanism_lead",
+    "infinity_mining_dimension:imd_mekanism_osmium",
+    "infinity_mining_dimension:imd_mekanism_tin",
+    "infinity_mining_dimension:imd_mekanism_uranium"
+  ],
+  "step": "underground_ores"
+}

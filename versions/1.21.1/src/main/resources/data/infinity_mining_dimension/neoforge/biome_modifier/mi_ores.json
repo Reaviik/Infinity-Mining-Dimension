@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_mi_antimony",
+    "infinity_mining_dimension:imd_mi_bauxite",
+    "infinity_mining_dimension:imd_mi_deepslate_antimony",
+    "infinity_mining_dimension:imd_mi_deepslate_bauxite",
+    "infinity_mining_dimension:imd_mi_deepslate_lead",
+    "infinity_mining_dimension:imd_mi_deepslate_lignite_coal",
+    "infinity_mining_dimension:imd_mi_deepslate_monazite",
+    "infinity_mining_dimension:imd_mi_deepslate_nickel",
+    "infinity_mining_dimension:imd_mi_deepslate_salt",
+    "infinity_mining_dimension:imd_mi_deepslate_tin",
+    "infinity_mining_dimension:imd_mi_deepslate_tungsten",
+    "infinity_mining_dimension:imd_mi_deepslate_uranium",
+    "infinity_mining_dimension:imd_mi_lead",
+    "infinity_mining_dimension:imd_mi_lignite_coal",
+    "infinity_mining_dimension:imd_mi_monazite",
+    "infinity_mining_dimension:imd_mi_nickel",
+    "infinity_mining_dimension:imd_mi_salt",
+    "infinity_mining_dimension:imd_mi_tin",
+    "infinity_mining_dimension:imd_mi_tungsten",
+    "infinity_mining_dimension:imd_mi_uranium"
+  ],
+  "step": "underground_ores"
+}

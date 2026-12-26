@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0,
+  "size": 6,
+  "targets": [
+    {
+      "state": "silentgear:azure_silver_ore",
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "infinity_mining_dimension:end_stone_replaceables"
+      }
+    }
+  ]
+}

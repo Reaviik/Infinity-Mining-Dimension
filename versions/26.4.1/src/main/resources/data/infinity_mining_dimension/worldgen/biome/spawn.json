@@ -1,0 +1,49 @@
+{
+  "temperature": -0.25,
+  "downfall": 0.5,
+  "has_precipitation": false,
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "minecraft:music.overworld.cherry_grove",
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "replace_current_music": false
+      }
+    },
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "sound": "minecraft:ambient.cave",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2.0
+      }
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [],
+          "axolotls": [],
+          "creature": [],
+          "misc": [],
+          "monster": [],
+          "underground_water_creature": [],
+          "water_ambient": [],
+          "water_creature": []
+        }
+      }
+    },
+    "minecraft:visual/sky_color": "#bdecfc",
+    "minecraft:visual/fog_color": "#f0fdfd",
+    "minecraft:visual/water_fog_color": "#050533"
+  },
+  "effects": {
+    "water_color": "#3938c9",
+    "grass_color": "#24ff27",
+    "foliage_color": "#652bee"
+  },
+  "carvers": [],
+  "features": []
+}

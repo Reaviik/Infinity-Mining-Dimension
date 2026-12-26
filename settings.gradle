@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'InfinityNexusMiningDimension'
+
+// Uma subpasta por versao do Minecraft (NeoForge).
+include 'versions:1.21.1'
+include 'versions:26.1.2'
+// Bases sem src do mod (prontas para portar o codigo)
+include 'versions:26.2'
+include 'versions:26.3'
+include 'versions:26.4'
+include 'versions:26.4.1'

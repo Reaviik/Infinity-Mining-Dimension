@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "infinity_nexus_mod"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_misc_deepslate_infinity",
+    "infinity_mining_dimension:imd_misc_infinity"
+  ],
+  "step": "underground_ores"
+}

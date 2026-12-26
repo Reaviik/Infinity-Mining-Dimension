@@ -1,0 +1,33 @@
+# Infinity Mining Dimension - NeoForge mod metadata (1.21.1)
+# Values like ${mod_id} are expanded from gradle.properties by the generateModMetadata task.
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+issueTrackerURL="https://github.com/Infinity-Nexus-Mods/Infinity-Mining-Dimension/issues"
+
+[[mods]] #mandatory
+modId="${mod_id}" #mandatory
+version="${mod_version}" #mandatory
+displayName="${mod_name}" #mandatory
+description='''
+A dimension made for mining: flat layers of end stone, netherrack, deepslate and stone
+packed with ores from vanilla and many modded companions.
+Use /mining (or /mine, /mina, /minerar) to travel back and forth.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[features.${mod_id}]
+javaVersion="[21,)"

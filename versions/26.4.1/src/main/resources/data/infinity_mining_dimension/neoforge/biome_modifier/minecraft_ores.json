@@ -1,0 +1,31 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_clay_block",
+    "infinity_mining_dimension:imd_coal",
+    "infinity_mining_dimension:imd_copper",
+    "infinity_mining_dimension:imd_deepslate_coal",
+    "infinity_mining_dimension:imd_deepslate_copper",
+    "infinity_mining_dimension:imd_deepslate_diamond",
+    "infinity_mining_dimension:imd_deepslate_emerald",
+    "infinity_mining_dimension:imd_deepslate_gold",
+    "infinity_mining_dimension:imd_deepslate_iron",
+    "infinity_mining_dimension:imd_deepslate_lapis",
+    "infinity_mining_dimension:imd_deepslate_redstone",
+    "infinity_mining_dimension:imd_diamond",
+    "infinity_mining_dimension:imd_emerald",
+    "infinity_mining_dimension:imd_end_blackstone",
+    "infinity_mining_dimension:imd_end_gilded_blackstone",
+    "infinity_mining_dimension:imd_gold",
+    "infinity_mining_dimension:imd_iron",
+    "infinity_mining_dimension:imd_lapis",
+    "infinity_mining_dimension:imd_nether_debris",
+    "infinity_mining_dimension:imd_nether_gold",
+    "infinity_mining_dimension:imd_nether_magma_block",
+    "infinity_mining_dimension:imd_nether_quartz",
+    "infinity_mining_dimension:imd_nether_soulsand",
+    "infinity_mining_dimension:imd_redstone"
+  ],
+  "step": "underground_ores"
+}

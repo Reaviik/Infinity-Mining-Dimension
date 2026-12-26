@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "railcraft"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "infinity_mining_dimension:infinity_mining_biome",
+  "features": [
+    "infinity_mining_dimension:imd_railcraft_lead",
+    "infinity_mining_dimension:imd_railcraft_nickel",
+    "infinity_mining_dimension:imd_railcraft_silver",
+    "infinity_mining_dimension:imd_railcraft_sulfur",
+    "infinity_mining_dimension:imd_railcraft_tin",
+    "infinity_mining_dimension:imd_railcraft_zinc"
+  ],
+  "step": "underground_ores"
+}
